@@ -1,0 +1,638 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title data-i18n="meta.home">BlueThread — Everyday essentials in timeless blue</title>
+  <meta name="description" content="BlueThread is a modern clothing label offering considered everyday essentials in organic cotton and responsibly sourced fabrics.">
+  <meta name="theme-color" content="#2563eb">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%232563eb'/%3E%3Cpath d='M22 20l10 6 10-6 10 6v22H12V26z' fill='none' stroke='white' stroke-width='3' stroke-linejoin='round'/%3E%3C/svg%3E">
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+Khmer:wght@400;500;600;700&family=Noto+Sans+SC:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brand: {
+              50: "#eff6ff", 100: "#dbeafe", 200: "#bfdbfe", 300: "#93c5fd",
+              400: "#60a5fa", 500: "#3b82f6", 600: "#2563eb", 700: "#1d4ed8",
+              800: "#1e40af", 900: "#1e3a8a"
+            }
+          },
+          fontFamily: {
+            sans: ["Inter", "Noto Sans Khmer", "Noto Sans SC", "ui-sans-serif", "system-ui", "sans-serif"]
+          },
+          boxShadow: {
+            soft: "0 24px 50px -34px rgba(15, 23, 42, 0.45)"
+          }
+        }
+      }
+    };
+  </script>
+
+  <!-- Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="./css/style.css">
+
+  <noscript>
+    <style>
+      [data-reveal] { opacity: 1 !important; transform: none !important; }
+      [data-lang-menu] { display: none !important; }
+    </style>
+  </noscript>
+</head>
+
+<body class="bg-white text-slate-900 antialiased overflow-x-hidden" data-page="home">
+  <a href="#main" class="sr-only focus:not-sr-only focus:absolute focus:left-4 focus:top-4 focus:z-[120] focus:rounded-full focus:bg-brand-600 focus:px-4 focus:py-2 focus:text-sm focus:font-semibold focus:text-white">Skip to content</a>
+
+  <!-- Announcement bar -->
+  <div class="brand-gradient text-white">
+    <div class="mx-auto flex h-9 max-w-7xl items-center justify-center gap-2 px-4 text-[11px] font-medium sm:text-xs">
+      <i class="fa-solid fa-truck-fast text-[11px]"></i>
+      <span data-i18n="announce.text">Free express shipping on orders over $75</span>
+      <a href="./products.html" class="hidden items-center gap-1 font-semibold underline decoration-white/40 underline-offset-2 transition hover:text-brand-100 sm:inline-flex" data-i18n="announce.link">Shop now</a>
+    </div>
+  </div>
+
+  <!-- Header -->
+  <header id="site-header" class="sticky top-0 z-50 border-b border-transparent bg-white/90 backdrop-blur-md">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+      <div class="flex h-16 items-center justify-between gap-3 lg:h-20">
+        <a href="./index.html" class="flex items-center gap-2.5" aria-label="BlueThread home">
+          <span class="grid h-9 w-9 place-items-center rounded-xl bg-brand-600 text-white shadow-[0_12px_22px_-14px_rgba(37,99,235,1)]">
+            <svg viewBox="0 0 24 24" class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true">
+              <path d="M8 4l4 2 4-2 4 2v12H4V6l4-2z"></path>
+              <path d="M15 9h5"></path>
+            </svg>
+          </span>
+          <span class="text-lg font-extrabold tracking-tight text-slate-900">Blue<span class="text-brand-600">Thread</span></span>
+        </a>
+
+        <nav class="hidden items-center gap-1 text-sm font-medium text-slate-600 lg:flex" aria-label="Main navigation">
+          <a href="./index.html" class="nav-link" data-nav="home" data-i18n="nav.home">Home</a>
+          <a href="./products.html" class="nav-link" data-nav="shop" data-i18n="nav.shop">Shop</a>
+          <a href="./contact.html" class="nav-link" data-nav="contact" data-i18n="nav.contact">Contact</a>
+        </nav>
+
+        <div class="flex items-center gap-1 sm:gap-2">
+          <a href="./products.html" class="icon-btn hidden sm:inline-flex" aria-label="Search" data-i18n-aria="nav.search">
+            <i class="fa-solid fa-magnifying-glass"></i>
+          </a>
+
+          <div class="relative">
+            <button type="button" class="flex h-10 items-center gap-1.5 rounded-full px-3 text-slate-600 transition hover:bg-brand-50 hover:text-brand-700" data-lang-toggle aria-label="Language" data-i18n-aria="nav.language" aria-haspopup="true" aria-expanded="false">
+              <i class="fa-solid fa-globe text-sm"></i>
+              <span class="hidden text-xs font-semibold tracking-wide sm:inline" data-lang-label>EN</span>
+              <i class="fa-solid fa-chevron-down text-[9px] opacity-60"></i>
+            </button>
+            <div class="lang-menu absolute right-0 top-12 hidden w-44 rounded-2xl border border-slate-100 bg-white p-1.5 shadow-xl" data-lang-menu role="menu">
+              <button type="button" class="lang-option is-active" data-lang-option="en" role="menuitem"><span>English</span><i class="fa-solid fa-check check text-xs"></i></button>
+              <button type="button" class="lang-option" data-lang-option="km" role="menuitem"><span>ខ្មែរ</span><i class="fa-solid fa-check check text-xs"></i></button>
+              <button type="button" class="lang-option" data-lang-option="zh" role="menuitem"><span>中文</span><i class="fa-solid fa-check check text-xs"></i></button>
+            </div>
+          </div>
+
+          <button type="button" class="icon-btn relative" data-cart-toggle aria-label="Shopping bag" data-i18n-aria="nav.bag">
+            <i class="fa-solid fa-bag-shopping"></i>
+            <span data-cart-count class="absolute -right-0.5 -top-0.5 grid h-[18px] min-w-[18px] place-items-center rounded-full bg-brand-600 px-1 text-[10px] font-bold text-white">0</span>
+          </button>
+
+          <button type="button" class="icon-btn lg:hidden" data-menu-open aria-label="Menu" data-i18n-aria="nav.menu">
+            <i class="fa-solid fa-bars text-lg"></i>
+          </button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile menu -->
+  <div class="overlay lg:hidden" data-mobile-overlay></div>
+  <aside class="mobile-panel lg:hidden" data-mobile-panel aria-hidden="true" aria-label="Mobile navigation">
+    <div class="flex items-center justify-between border-b border-slate-100 px-5 py-4">
+      <span class="flex items-center gap-2 text-base font-extrabold text-slate-900">
+        <span class="grid h-8 w-8 place-items-center rounded-lg bg-brand-600 text-white">
+          <svg viewBox="0 0 24 24" class="h-4 w-4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M8 4l4 2 4-2 4 2v12H4V6l4-2z"></path></svg>
+        </span>
+        Blue<span class="text-brand-600">Thread</span>
+      </span>
+      <button type="button" class="icon-btn" data-menu-close aria-label="Close menu" data-i18n-aria="nav.close">
+        <i class="fa-solid fa-xmark text-xl"></i>
+      </button>
+    </div>
+
+    <div class="flex-1 overflow-y-auto px-5 py-6">
+      <nav class="space-y-1 text-base font-semibold text-slate-700">
+        <a href="./index.html" class="flex items-center justify-between rounded-xl px-3 py-3 transition hover:bg-brand-50 hover:text-brand-700">
+          <span data-i18n="nav.home">Home</span><i class="fa-solid fa-arrow-right text-xs text-slate-300"></i>
+        </a>
+        <a href="./products.html" class="flex items-center justify-between rounded-xl px-3 py-3 transition hover:bg-brand-50 hover:text-brand-700">
+          <span data-i18n="nav.shop">Shop</span><i class="fa-solid fa-arrow-right text-xs text-slate-300"></i>
+        </a>
+        <a href="./contact.html" class="flex items-center justify-between rounded-xl px-3 py-3 transition hover:bg-brand-50 hover:text-brand-700">
+          <span data-i18n="nav.contact">Contact</span><i class="fa-solid fa-arrow-right text-xs text-slate-300"></i>
+        </a>
+      </nav>
+
+      <p class="mt-7 px-3 text-[11px] font-bold uppercase tracking-[0.16em] text-slate-400" data-i18n="nav.language">Language</p>
+      <div class="mt-2 grid grid-cols-3 gap-2">
+        <button type="button" class="chip justify-center" data-lang-option="en">EN</button>
+        <button type="button" class="chip justify-center" data-lang-option="km">ខ្មែរ</button>
+        <button type="button" class="chip justify-center" data-lang-option="zh">中文</button>
+      </div>
+
+      <div class="mt-7 space-y-3 rounded-2xl bg-slate-50 p-4 text-sm text-slate-600">
+        <p class="flex items-center gap-2.5"><i class="fa-solid fa-phone text-brand-600"></i><span>+855 23 456 789</span></p>
+        <p class="flex items-center gap-2.5"><i class="fa-regular fa-envelope text-brand-600"></i><span>hello@bluethread.com</span></p>
+        <p class="flex items-center gap-2.5"><i class="fa-solid fa-location-dot text-brand-600"></i><span>Phnom Penh, Cambodia</span></p>
+      </div>
+    </div>
+
+    <div class="border-t border-slate-100 p-5">
+      <a href="./products.html" class="btn btn-primary w-full" data-i18n="common.shopNow">Shop now</a>
+    </div>
+  </aside>
+
+  <!-- Cart drawer -->
+  <div class="overlay" data-cart-overlay></div>
+  <aside class="drawer" data-cart-drawer aria-hidden="true" role="dialog" aria-modal="true" aria-label="Shopping bag">
+    <div class="flex items-center justify-between border-b border-slate-100 px-5 py-4">
+      <h2 class="flex items-center gap-2 text-base font-bold text-slate-900">
+        <i class="fa-solid fa-bag-shopping text-brand-600"></i>
+        <span data-i18n="cart.title">Your bag</span>
+        <span class="text-sm font-semibold text-slate-400" data-cart-title-count></span>
+      </h2>
+      <button type="button" class="icon-btn" data-cart-close aria-label="Close bag" data-i18n-aria="nav.close">
+        <i class="fa-solid fa-xmark text-xl"></i>
+      </button>
+    </div>
+
+    <div class="border-b border-slate-100 px-5 py-3">
+      <p class="text-xs font-medium text-slate-600" data-cart-shipping-text></p>
+      <div class="mt-2 h-1.5 overflow-hidden rounded-full bg-slate-100">
+        <div class="h-full rounded-full bg-brand-600 transition-all duration-500" style="width: 0%" data-cart-shipping-bar></div>
+      </div>
+    </div>
+
+    <div class="flex-1 overflow-y-auto px-5" data-cart-body>
+      <div data-cart-items></div>
+    </div>
+
+    <div class="hidden flex-1 flex-col items-center justify-center px-6 pb-10 text-center" data-cart-empty>
+      <span class="grid h-16 w-16 place-items-center rounded-full bg-brand-50 text-brand-600">
+        <i class="fa-solid fa-bag-shopping text-xl"></i>
+      </span>
+      <h3 class="mt-4 text-base font-semibold text-slate-900" data-i18n="cart.empty">Your bag is empty</h3>
+      <p class="mt-1 max-w-[16rem] text-sm text-slate-500" data-i18n="cart.emptyDesc">Add a few essentials and they will show up here.</p>
+      <a href="./products.html" class="btn btn-primary btn-sm mt-5" data-cart-close data-i18n="cart.continue">Continue shopping</a>
+    </div>
+
+    <div class="hidden border-t border-slate-100 px-5 py-4" data-cart-footer>
+      <div class="flex items-center justify-between text-sm">
+        <span class="text-slate-500" data-i18n="cart.subtotal">Subtotal</span>
+        <span class="text-lg font-bold text-slate-900" data-cart-subtotal>$0.00</span>
+      </div>
+      <button type="button" class="btn btn-primary mt-3 w-full" data-cart-checkout>
+        <i class="fa-solid fa-lock text-xs"></i>
+        <span data-i18n="cart.checkout">Checkout</span>
+      </button>
+      <p class="mt-2 text-center text-[11px] text-slate-400" data-i18n="cart.note">Taxes and shipping calculated at checkout.</p>
+    </div>
+  </aside>
+
+  <div id="toast-stack" class="pointer-events-none fixed bottom-4 right-4 z-[120] flex w-[calc(100%-2rem)] max-w-sm flex-col gap-2 sm:bottom-6 sm:right-6"></div>
+
+  <main id="main">
+    <!-- Hero -->
+    <section class="relative overflow-hidden mesh-bg">
+      <div class="mx-auto grid max-w-7xl items-center gap-14 px-4 pb-16 pt-12 sm:px-6 lg:grid-cols-2 lg:gap-10 lg:px-8 lg:pb-24 lg:pt-16">
+        <div data-reveal>
+          <span class="inline-flex items-center gap-2 rounded-full border border-brand-100 bg-white px-3 py-1.5 text-[10px] font-bold uppercase tracking-[0.16em] text-brand-700 shadow-sm">
+            <span class="h-1.5 w-1.5 rounded-full bg-brand-600"></span>
+            <span data-i18n="hero.badge">New season 2026</span>
+          </span>
+
+          <h1 class="mt-6 text-[2.5rem] font-extrabold leading-[1.05] tracking-tight text-slate-900 sm:text-5xl lg:text-[3.65rem]">
+            <span data-i18n="hero.title1">Everyday essentials</span><br>
+            <span class="text-brand-600" data-i18n="hero.title2">in timeless blue.</span>
+          </h1>
+
+          <p class="mt-5 max-w-xl text-base leading-relaxed text-slate-600 sm:text-lg" data-i18n="hero.subtitle">Thoughtfully made clothing for work, weekends and everything between. Organic fabrics, honest pricing and fits you will keep reaching for.</p>
+
+          <div class="mt-8 flex flex-wrap items-center gap-3">
+            <a href="./products.html" class="btn btn-primary">
+              <i class="fa-solid fa-bag-shopping text-xs"></i>
+              <span data-i18n="hero.cta1">Shop the collection</span>
+            </a>
+            <a href="#new-arrivals" class="btn btn-secondary">
+              <span data-i18n="hero.cta2">Explore new arrivals</span>
+              <i class="fa-solid fa-arrow-right text-xs"></i>
+            </a>
+          </div>
+
+          <dl class="mt-10 grid max-w-lg grid-cols-3 gap-4 border-t border-slate-200/80 pt-6">
+            <div>
+              <dt class="text-2xl font-extrabold text-slate-900" data-i18n="hero.stat1">120+</dt>
+              <dd class="mt-1 text-[10px] font-semibold uppercase leading-relaxed tracking-[0.1em] text-slate-500" data-i18n="hero.stat1label">Everyday styles</dd>
+            </div>
+            <div>
+              <dt class="text-2xl font-extrabold text-slate-900" data-i18n="hero.stat2">40k</dt>
+              <dd class="mt-1 text-[10px] font-semibold uppercase leading-relaxed tracking-[0.1em] text-slate-500" data-i18n="hero.stat2label">Happy customers</dd>
+            </div>
+            <div>
+              <dt class="flex items-center gap-1 text-2xl font-extrabold text-slate-900">
+                <span data-i18n="hero.stat3">4.9/5</span>
+                <i class="fa-solid fa-star text-sm text-amber-400"></i>
+              </dt>
+              <dd class="mt-1 text-[10px] font-semibold uppercase leading-relaxed tracking-[0.1em] text-slate-500" data-i18n="hero.stat3label">Average rating</dd>
+            </div>
+          </dl>
+        </div>
+
+        <div class="relative mx-auto w-full max-w-md lg:max-w-none" data-reveal>
+          <div class="hero-frame relative">
+            <div class="relative z-10 overflow-hidden rounded-[2rem] border border-white/60 bg-white p-2.5 shadow-[0_40px_80px_-50px_rgba(15,23,42,0.55)]">
+              <div class="art aspect-[4/5] overflow-hidden rounded-[1.6rem]" data-hero-art></div>
+            </div>
+
+            <div class="absolute -left-3 top-10 z-20 hidden items-center gap-3 rounded-2xl border border-slate-100 bg-white/95 p-3 pr-4 shadow-xl backdrop-blur sm:flex">
+              <span class="grid h-10 w-10 place-items-center rounded-xl bg-brand-50 text-brand-600">
+                <i class="fa-solid fa-truck-fast"></i>
+              </span>
+              <div>
+                <p class="text-xs font-bold text-slate-900" data-i18n="hero.shipTitle">Free shipping</p>
+                <p class="text-[11px] text-slate-500" data-i18n="hero.shipDesc">On orders over $75</p>
+              </div>
+            </div>
+
+            <div class="absolute -bottom-5 right-0 z-20 hidden items-center gap-3 rounded-2xl border border-slate-100 bg-white/95 p-3 pr-4 shadow-xl backdrop-blur sm:flex">
+              <span class="grid h-10 w-10 place-items-center rounded-xl bg-emerald-50 text-emerald-600">
+                <i class="fa-solid fa-rotate-left"></i>
+              </span>
+              <div>
+                <p class="text-xs font-bold text-slate-900" data-i18n="hero.returnTitle">30-day returns</p>
+                <p class="text-[11px] text-slate-500" data-i18n="hero.returnDesc">No questions asked</p>
+              </div>
+            </div>
+
+            <div class="absolute -left-5 bottom-14 z-20 hidden w-24 overflow-hidden rounded-2xl border border-white/70 bg-white p-1 shadow-lg lg:block">
+              <div class="art aspect-square" data-hero-art-secondary></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Benefits -->
+    <section class="border-y border-slate-100 bg-white">
+      <div class="mx-auto grid max-w-7xl gap-x-8 gap-y-6 px-4 py-9 sm:grid-cols-2 sm:px-6 lg:grid-cols-4 lg:px-8">
+        <div class="flex items-start gap-3" data-reveal>
+          <span class="grid h-10 w-10 shrink-0 place-items-center rounded-xl bg-brand-50 text-brand-600"><i class="fa-solid fa-truck-fast"></i></span>
+          <div>
+            <h2 class="text-sm font-bold text-slate-900" data-i18n="benefits.1.title">Free express shipping</h2>
+            <p class="mt-0.5 text-xs leading-relaxed text-slate-500" data-i18n="benefits.1.desc">Delivered in 2–4 business days.</p>
+          </div>
+        </div>
+        <div class="flex items-start gap-3" data-reveal>
+          <span class="grid h-10 w-10 shrink-0 place-items-center rounded-xl bg-brand-50 text-brand-600"><i class="fa-solid fa-rotate-left"></i></span>
+          <div>
+            <h2 class="text-sm font-bold text-slate-900" data-i18n="benefits.2.title">30-day returns</h2>
+            <p class="mt-0.5 text-xs leading-relaxed text-slate-500" data-i18n="benefits.2.desc">Changed your mind? Return it easily.</p>
+          </div>
+        </div>
+        <div class="flex items-start gap-3" data-reveal>
+          <span class="grid h-10 w-10 shrink-0 place-items-center rounded-xl bg-brand-50 text-brand-600"><i class="fa-solid fa-shield-halved"></i></span>
+          <div>
+            <h2 class="text-sm font-bold text-slate-900" data-i18n="benefits.3.title">Secure checkout</h2>
+            <p class="mt-0.5 text-xs leading-relaxed text-slate-500" data-i18n="benefits.3.desc">Encrypted payments, every time.</p>
+          </div>
+        </div>
+        <div class="flex items-start gap-3" data-reveal>
+          <span class="grid h-10 w-10 shrink-0 place-items-center rounded-xl bg-brand-50 text-brand-600"><i class="fa-solid fa-headset"></i></span>
+          <div>
+            <h2 class="text-sm font-bold text-slate-900" data-i18n="benefits.4.title">Real human support</h2>
+            <p class="mt-0.5 text-xs leading-relaxed text-slate-500" data-i18n="benefits.4.desc">We reply within 24 hours.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Categories -->
+    <section class="mx-auto max-w-7xl px-4 py-16 sm:px-6 lg:px-8 lg:py-24">
+      <div class="flex flex-col gap-5 sm:flex-row sm:items-end sm:justify-between" data-reveal>
+        <div class="max-w-xl">
+          <p class="text-[11px] font-bold uppercase tracking-[0.18em] text-brand-600" data-i18n="cat.eyebrow">Shop by category</p>
+          <h2 class="mt-2 text-2xl font-extrabold tracking-tight text-slate-900 sm:text-3xl" data-i18n="cat.title">Find your everyday fit</h2>
+          <p class="mt-2 text-sm leading-relaxed text-slate-500" data-i18n="cat.subtitle">Four edits, one wardrobe. Start with the pieces you will wear on repeat.</p>
+        </div>
+        <a href="./products.html" class="btn btn-secondary btn-sm self-start sm:self-auto">
+          <span data-i18n="common.viewAll">View all</span>
+          <i class="fa-solid fa-arrow-right text-[10px]"></i>
+        </a>
+      </div>
+
+      <div class="mt-9 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+        <a href="./products.html?category=women" class="group relative overflow-hidden rounded-2xl border border-slate-100 bg-white p-4 transition duration-300 hover:border-brand-200 hover:shadow-soft" data-reveal>
+          <div class="flex items-start justify-between">
+            <span class="grid h-9 w-9 place-items-center rounded-lg bg-brand-50 text-brand-600"><i class="fa-solid fa-venus text-xs"></i></span>
+            <i class="fa-solid fa-arrow-right text-xs text-slate-300 transition group-hover:translate-x-0.5 group-hover:text-brand-600"></i>
+          </div>
+          <div class="art mt-5 h-28 w-full"><div class="h-full w-full" data-cat-art="women"></div></div>
+          <h3 class="mt-4 text-base font-bold text-slate-900" data-i18n="cat.women">Women</h3>
+          <p class="mt-0.5 text-xs text-slate-500" data-cat-count="women">6 styles</p>
+        </a>
+
+        <a href="./products.html?category=men" class="group relative overflow-hidden rounded-2xl border border-slate-100 bg-white p-4 transition duration-300 hover:border-brand-200 hover:shadow-soft" data-reveal>
+          <div class="flex items-start justify-between">
+            <span class="grid h-9 w-9 place-items-center rounded-lg bg-brand-50 text-brand-600"><i class="fa-solid fa-mars text-xs"></i></span>
+            <i class="fa-solid fa-arrow-right text-xs text-slate-300 transition group-hover:translate-x-0.5 group-hover:text-brand-600"></i>
+          </div>
+          <div class="art mt-5 h-28 w-full"><div class="h-full w-full" data-cat-art="men"></div></div>
+          <h3 class="mt-4 text-base font-bold text-slate-900" data-i18n="cat.men">Men</h3>
+          <p class="mt-0.5 text-xs text-slate-500" data-cat-count="men">5 styles</p>
+        </a>
+
+        <a href="./products.html?category=outerwear" class="group relative overflow-hidden rounded-2xl border border-slate-100 bg-white p-4 transition duration-300 hover:border-brand-200 hover:shadow-soft" data-reveal>
+          <div class="flex items-start justify-between">
+            <span class="grid h-9 w-9 place-items-center rounded-lg bg-brand-50 text-brand-600"><i class="fa-solid fa-vest text-xs"></i></span>
+            <i class="fa-solid fa-arrow-right text-xs text-slate-300 transition group-hover:translate-x-0.5 group-hover:text-brand-600"></i>
+          </div>
+          <div class="art mt-5 h-28 w-full"><div class="h-full w-full" data-cat-art="outerwear"></div></div>
+          <h3 class="mt-4 text-base font-bold text-slate-900" data-i18n="cat.outerwear">Outerwear</h3>
+          <p class="mt-0.5 text-xs text-slate-500" data-cat-count="outerwear">2 styles</p>
+        </a>
+
+        <a href="./products.html?category=accessories" class="group relative overflow-hidden rounded-2xl border border-slate-100 bg-white p-4 transition duration-300 hover:border-brand-200 hover:shadow-soft" data-reveal>
+          <div class="flex items-start justify-between">
+            <span class="grid h-9 w-9 place-items-center rounded-lg bg-brand-50 text-brand-600"><i class="fa-solid fa-bag-shopping text-xs"></i></span>
+            <i class="fa-solid fa-arrow-right text-xs text-slate-300 transition group-hover:translate-x-0.5 group-hover:text-brand-600"></i>
+          </div>
+          <div class="art mt-5 h-28 w-full"><div class="h-full w-full" data-cat-art="accessories"></div></div>
+          <h3 class="mt-4 text-base font-bold text-slate-900" data-i18n="cat.accessories">Accessories</h3>
+          <p class="mt-0.5 text-xs text-slate-500" data-cat-count="accessories">2 styles</p>
+        </a>
+      </div>
+    </section>
+
+    <!-- New arrivals -->
+    <section id="new-arrivals" class="border-y border-slate-100 bg-slate-50/70 py-16 lg:py-24">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div class="flex flex-col gap-5 sm:flex-row sm:items-end sm:justify-between" data-reveal>
+          <div class="max-w-xl">
+            <p class="text-[11px] font-bold uppercase tracking-[0.18em] text-brand-600" data-i18n="arrivals.eyebrow">Just landed</p>
+            <h2 class="mt-2 text-2xl font-extrabold tracking-tight text-slate-900 sm:text-3xl" data-i18n="arrivals.title">New arrivals</h2>
+            <p class="mt-2 text-sm leading-relaxed text-slate-500" data-i18n="arrivals.subtitle">Fresh cuts and seasonal colours, ready for your next rotation.</p>
+          </div>
+          <a href="./products.html" class="btn btn-primary btn-sm self-start sm:self-auto">
+            <span data-i18n="common.viewAll">View all</span>
+            <i class="fa-solid fa-arrow-right text-[10px]"></i>
+          </a>
+        </div>
+        <div class="mt-9 grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4 lg:gap-5" data-new-arrivals></div>
+      </div>
+    </section>
+
+    <!-- Capsule banner -->
+    <section class="mx-auto max-w-7xl px-4 py-16 sm:px-6 lg:px-8 lg:py-20">
+      <div class="relative overflow-hidden rounded-3xl bg-slate-900" data-reveal>
+        <div class="dot-grid absolute inset-0 opacity-[0.12]"></div>
+        <div class="absolute -right-24 -top-24 h-72 w-72 rounded-full bg-brand-600/30 blur-3xl"></div>
+        <div class="absolute -bottom-24 left-1/4 h-64 w-64 rounded-full bg-brand-500/20 blur-3xl"></div>
+
+        <div class="relative grid gap-8 p-7 sm:p-12 lg:grid-cols-2 lg:items-center lg:p-14">
+          <div>
+            <p class="text-[11px] font-bold uppercase tracking-[0.18em] text-brand-300" data-i18n="banner.eyebrow">The capsule edit</p>
+            <h2 class="mt-3 text-2xl font-extrabold leading-tight tracking-tight text-white sm:text-3xl lg:text-4xl" data-i18n="banner.title">Build a wardrobe that works harder</h2>
+            <p class="mt-4 max-w-lg text-sm leading-relaxed text-slate-300 sm:text-base" data-i18n="banner.desc">Mix, match and layer 12 essential pieces into more than 40 looks. Fewer, better things.</p>
+            <div class="mt-7 flex flex-wrap items-center gap-4">
+              <a href="./products.html" class="btn bg-white text-slate-900 hover:bg-brand-50">
+                <span data-i18n="banner.cta">Shop the capsule</span>
+                <i class="fa-solid fa-arrow-right text-xs"></i>
+              </a>
+              <p class="flex items-center gap-2 text-[11px] font-medium text-slate-400">
+                <i class="fa-solid fa-circle-check text-brand-400"></i>
+                <span data-i18n="banner.note">Free shipping over $75 · 30-day returns</span>
+              </p>
+            </div>
+          </div>
+
+          <div class="relative mx-auto w-full max-w-xs sm:max-w-sm">
+            <div class="absolute inset-x-6 bottom-0 h-40 rounded-full bg-brand-600/30 blur-2xl"></div>
+            <div class="art relative aspect-[4/5] overflow-hidden rounded-2xl border border-white/10 bg-brand-900/40" data-banner-art></div>
+            <div class="absolute -left-3 top-5 hidden w-20 overflow-hidden rounded-xl border border-white/20 bg-white/95 p-1 shadow-lg sm:block">
+              <div class="art aspect-square" data-hero-art-tertiary></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Bestsellers -->
+    <section class="mx-auto max-w-7xl px-4 pb-16 sm:px-6 lg:px-8 lg:pb-24">
+      <div class="flex flex-col gap-5 sm:flex-row sm:items-end sm:justify-between" data-reveal>
+        <div class="max-w-xl">
+          <p class="text-[11px] font-bold uppercase tracking-[0.18em] text-brand-600" data-i18n="best.eyebrow">Customer favourites</p>
+          <h2 class="mt-2 text-2xl font-extrabold tracking-tight text-slate-900 sm:text-3xl" data-i18n="best.title">Bestsellers this month</h2>
+          <p class="mt-2 text-sm leading-relaxed text-slate-500" data-i18n="best.subtitle">The pieces our community keeps coming back for.</p>
+        </div>
+        <a href="./products.html?sort=rating" class="btn btn-secondary btn-sm self-start sm:self-auto">
+          <span data-i18n="common.viewAll">View all</span>
+          <i class="fa-solid fa-arrow-right text-[10px]"></i>
+        </a>
+      </div>
+      <div class="mt-9 grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4 lg:gap-5" data-bestsellers></div>
+    </section>
+
+    <!-- Values -->
+    <section id="values" class="bg-slate-50 py-16 lg:py-24">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div class="mx-auto max-w-2xl text-center" data-reveal>
+          <p class="text-[11px] font-bold uppercase tracking-[0.18em] text-brand-600" data-i18n="values.eyebrow">Why BlueThread</p>
+          <h2 class="mt-2 text-2xl font-extrabold tracking-tight text-slate-900 sm:text-3xl" data-i18n="values.title">Clean design, considered details</h2>
+          <p class="mt-2 text-sm leading-relaxed text-slate-500" data-i18n="values.subtitle">Good clothing should feel good to buy, wear and keep.</p>
+        </div>
+
+        <div class="mt-10 grid gap-4 lg:grid-cols-3">
+          <article class="rounded-2xl border border-slate-100 bg-white p-6 transition duration-300 hover:border-brand-200 hover:shadow-soft" data-reveal>
+            <span class="grid h-11 w-11 place-items-center rounded-xl bg-brand-50 text-brand-600"><i class="fa-solid fa-leaf"></i></span>
+            <h3 class="mt-5 text-base font-bold text-slate-900" data-i18n="values.1.title">Responsible fabrics</h3>
+            <p class="mt-2 text-sm leading-relaxed text-slate-500" data-i18n="values.1.desc">Organic cotton, recycled denim and low-impact dyes.</p>
+          </article>
+          <article class="rounded-2xl border border-slate-100 bg-white p-6 transition duration-300 hover:border-brand-200 hover:shadow-soft" data-reveal>
+            <span class="grid h-11 w-11 place-items-center rounded-xl bg-brand-50 text-brand-600"><i class="fa-solid fa-handshake-angle"></i></span>
+            <h3 class="mt-5 text-base font-bold text-slate-900" data-i18n="values.2.title">Fair production</h3>
+            <p class="mt-2 text-sm leading-relaxed text-slate-500" data-i18n="values.2.desc">Made in audited factories with fair wages.</p>
+          </article>
+          <article class="rounded-2xl border border-slate-100 bg-white p-6 transition duration-300 hover:border-brand-200 hover:shadow-soft" data-reveal>
+            <span class="grid h-11 w-11 place-items-center rounded-xl bg-brand-50 text-brand-600"><i class="fa-solid fa-medal"></i></span>
+            <h3 class="mt-5 text-base font-bold text-slate-900" data-i18n="values.3.title">Designed to last</h3>
+            <p class="mt-2 text-sm leading-relaxed text-slate-500" data-i18n="values.3.desc">Reinforced seams and quality checks on every piece.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="mx-auto max-w-7xl px-4 py-16 sm:px-6 lg:px-8 lg:py-24">
+      <div class="mx-auto max-w-2xl text-center" data-reveal>
+        <p class="text-[11px] font-bold uppercase tracking-[0.18em] text-brand-600" data-i18n="testi.eyebrow">Loved by 40,000+ customers</p>
+        <h2 class="mt-2 text-2xl font-extrabold tracking-tight text-slate-900 sm:text-3xl" data-i18n="testi.title">What people are saying</h2>
+        <p class="mt-2 text-sm leading-relaxed text-slate-500" data-i18n="testi.subtitle">Real reviews from people who bought and kept wearing.</p>
+      </div>
+
+      <div class="mt-10 grid gap-4 lg:grid-cols-3">
+        <figure class="flex h-full flex-col rounded-2xl border border-slate-100 bg-white p-6" data-reveal>
+          <div class="flex items-center gap-1 text-amber-400">
+            <i class="fa-solid fa-star text-xs"></i><i class="fa-solid fa-star text-xs"></i><i class="fa-solid fa-star text-xs"></i><i class="fa-solid fa-star text-xs"></i><i class="fa-solid fa-star text-xs"></i>
+          </div>
+          <blockquote class="mt-4 flex-1 text-sm leading-relaxed text-slate-600" data-i18n="testi.1.text">The hoodie is the softest thing I own. I have washed it 20 times and it still looks new.</blockquote>
+          <figcaption class="mt-5 flex items-center gap-3 border-t border-slate-100 pt-4">
+            <span class="grid h-9 w-9 place-items-center rounded-full bg-brand-50 text-xs font-bold text-brand-700">SM</span>
+            <span>
+              <span class="block text-sm font-semibold text-slate-900" data-i18n="testi.1.name">Sokha M.</span>
+              <span class="block text-xs text-slate-400" data-i18n="testi.1.role">Phnom Penh</span>
+            </span>
+          </figcaption>
+        </figure>
+
+        <figure class="flex h-full flex-col rounded-2xl border border-slate-100 bg-white p-6" data-reveal>
+          <div class="flex items-center gap-1 text-amber-400">
+            <i class="fa-solid fa-star text-xs"></i><i class="fa-solid fa-star text-xs"></i><i class="fa-solid fa-star text-xs"></i><i class="fa-solid fa-star text-xs"></i><i class="fa-solid fa-star text-xs"></i>
+          </div>
+          <blockquote class="mt-4 flex-1 text-sm leading-relaxed text-slate-600" data-i18n="testi.2.text">Finally a brand where the fit matches the size guide. Delivery took two days.</blockquote>
+          <figcaption class="mt-5 flex items-center gap-3 border-t border-slate-100 pt-4">
+            <span class="grid h-9 w-9 place-items-center rounded-full bg-brand-50 text-xs font-bold text-brand-700">DR</span>
+            <span>
+              <span class="block text-sm font-semibold text-slate-900" data-i18n="testi.2.name">Daniel R.</span>
+              <span class="block text-xs text-slate-400" data-i18n="testi.2.role">Singapore</span>
+            </span>
+          </figcaption>
+        </figure>
+
+        <figure class="flex h-full flex-col rounded-2xl border border-slate-100 bg-white p-6" data-reveal>
+          <div class="flex items-center gap-1 text-amber-400">
+            <i class="fa-solid fa-star text-xs"></i><i class="fa-solid fa-star text-xs"></i><i class="fa-solid fa-star text-xs"></i><i class="fa-solid fa-star text-xs"></i><i class="fa-solid fa-star text-xs"></i>
+          </div>
+          <blockquote class="mt-4 flex-1 text-sm leading-relaxed text-slate-600" data-i18n="testi.3.text">The denim jacket is beautifully made. It is now the piece I reach for every day.</blockquote>
+          <figcaption class="mt-5 flex items-center gap-3 border-t border-slate-100 pt-4">
+            <span class="grid h-9 w-9 place-items-center rounded-full bg-brand-50 text-xs font-bold text-brand-700">LT</span>
+            <span>
+              <span class="block text-sm font-semibold text-slate-900" data-i18n="testi.3.name">Linh T.</span>
+              <span class="block text-xs text-slate-400" data-i18n="testi.3.role">Ho Chi Minh City</span>
+            </span>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- Newsletter -->
+    <section class="mx-auto max-w-7xl px-4 pb-16 sm:px-6 lg:px-8 lg:pb-24">
+      <div class="brand-gradient relative overflow-hidden rounded-3xl px-6 py-12 text-white sm:px-10 lg:px-14" data-reveal>
+        <div class="absolute -right-16 -top-16 h-64 w-64 rounded-full border border-white/15"></div>
+        <div class="absolute -bottom-20 -left-10 h-64 w-64 rounded-full border border-white/10"></div>
+        <div class="relative grid gap-8 lg:grid-cols-2 lg:items-center">
+          <div>
+            <h2 class="text-2xl font-extrabold tracking-tight sm:text-3xl" data-i18n="news.title">Get 10% off your first order</h2>
+            <p class="mt-3 max-w-lg text-sm leading-relaxed text-brand-100" data-i18n="news.desc">Join the BlueThread list for early access to drops, restocks and member-only offers.</p>
+          </div>
+          <form class="w-full" data-newsletter-form novalidate>
+            <div class="flex flex-col gap-2 sm:flex-row">
+              <label class="sr-only" for="newsletter-email" data-i18n="contact.form.email">Email address</label>
+              <input id="newsletter-email" type="email" name="email" autocomplete="email" class="field flex-1 rounded-full border-0 bg-white/95 px-5 text-slate-900 placeholder:text-slate-400" placeholder="Your email address" data-i18n-placeholder="news.placeholder" required>
+              <button type="submit" class="btn bg-white text-brand-700 hover:bg-brand-50">
+                <span data-i18n="news.cta">Subscribe</span>
+                <i class="fa-solid fa-arrow-right text-xs"></i>
+              </button>
+            </div>
+            <p class="mt-2.5 flex items-center gap-1.5 text-[11px] text-brand-100">
+              <i class="fa-solid fa-shield-halved text-[10px]"></i>
+              <span data-i18n="news.privacy">No spam. Unsubscribe whenever you want.</span>
+            </p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="border-t border-slate-100 bg-slate-50">
+    <div class="mx-auto max-w-7xl px-4 py-14 sm:px-6 lg:px-8">
+      <div class="grid gap-10 lg:grid-cols-12">
+        <div class="lg:col-span-4">
+          <a href="./index.html" class="flex items-center gap-2.5" aria-label="BlueThread home">
+            <span class="grid h-9 w-9 place-items-center rounded-xl bg-brand-600 text-white">
+              <svg viewBox="0 0 24 24" class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M8 4l4 2 4-2 4 2v12H4V6l4-2z"></path></svg>
+            </span>
+            <span class="text-lg font-extrabold tracking-tight text-slate-900">Blue<span class="text-brand-600">Thread</span></span>
+          </a>
+          <p class="mt-4 max-w-sm text-sm leading-relaxed text-slate-500" data-i18n="footer.about">Modern essentials in considered fabrics, made to be worn every day.</p>
+          <div class="mt-5 flex items-center gap-2">
+            <a href="#" class="grid h-9 w-9 place-items-center rounded-full border border-slate-200 bg-white text-slate-500 transition hover:border-brand-200 hover:text-brand-600" aria-label="Instagram"><i class="fa-brands fa-instagram text-sm"></i></a>
+            <a href="#" class="grid h-9 w-9 place-items-center rounded-full border border-slate-200 bg-white text-slate-500 transition hover:border-brand-200 hover:text-brand-600" aria-label="Facebook"><i class="fa-brands fa-facebook-f text-sm"></i></a>
+            <a href="#" class="grid h-9 w-9 place-items-center rounded-full border border-slate-200 bg-white text-slate-500 transition hover:border-brand-200 hover:text-brand-600" aria-label="Telegram"><i class="fa-brands fa-telegram text-sm"></i></a>
+            <a href="#" class="grid h-9 w-9 place-items-center rounded-full border border-slate-200 bg-white text-slate-500 transition hover:border-brand-200 hover:text-brand-600" aria-label="TikTok"><i class="fa-brands fa-tiktok text-sm"></i></a>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-2 gap-8 sm:grid-cols-3 lg:col-span-8">
+          <div>
+            <h3 class="text-[11px] font-bold uppercase tracking-[0.16em] text-slate-400" data-i18n="footer.shop">Shop</h3>
+            <ul class="mt-4 space-y-2.5 text-sm text-slate-600">
+              <li><a href="./products.html" class="transition hover:text-brand-700" data-i18n="footer.newArrivals">New arrivals</a></li>
+              <li><a href="./products.html?category=women" class="transition hover:text-brand-700" data-i18n="footer.women">Women</a></li>
+              <li><a href="./products.html?category=men" class="transition hover:text-brand-700" data-i18n="footer.men">Men</a></li>
+              <li><a href="./products.html?category=accessories" class="transition hover:text-brand-700" data-i18n="footer.accessories">Accessories</a></li>
+            </ul>
+          </div>
+          <div>
+            <h3 class="text-[11px] font-bold uppercase tracking-[0.16em] text-slate-400" data-i18n="footer.help">Help</h3>
+            <ul class="mt-4 space-y-2.5 text-sm text-slate-600">
+              <li><a href="./contact.html" class="transition hover:text-brand-700" data-i18n="footer.contactUs">Contact us</a></li>
+              <li><a href="./contact.html#faq" class="transition hover:text-brand-700" data-i18n="footer.shipping">Shipping &amp; returns</a></li>
+              <li><a href="./product-detail.html?id=p1" class="transition hover:text-brand-700" data-i18n="footer.sizeGuide">Size guide</a></li>
+              <li><a href="./contact.html" class="transition hover:text-brand-700" data-i18n="footer.track">Track order</a></li>
+            </ul>
+          </div>
+          <div>
+            <h3 class="text-[11px] font-bold uppercase tracking-[0.16em] text-slate-400" data-i18n="footer.company">Company</h3>
+            <ul class="mt-4 space-y-2.5 text-sm text-slate-600">
+              <li><a href="./index.html#values" class="transition hover:text-brand-700" data-i18n="footer.story">Our story</a></li>
+              <li><a href="./index.html#values" class="transition hover:text-brand-700" data-i18n="footer.sustainability">Sustainability</a></li>
+              <li><a href="./contact.html" class="transition hover:text-brand-700" data-i18n="footer.stores">Stores</a></li>
+              <li><a href="./contact.html" class="transition hover:text-brand-700" data-i18n="footer.careers">Careers</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="mt-12 flex flex-col gap-4 border-t border-slate-200 pt-6 sm:flex-row sm:items-center sm:justify-between">
+        <p class="text-xs text-slate-500">
+          &copy; <span data-year>2026</span> BlueThread. <span data-i18n="footer.rights">All rights reserved.</span>
+        </p>
+        <div class="flex items-center gap-3 text-slate-400">
+          <span class="text-[10px] font-semibold uppercase tracking-[0.12em]" data-i18n="footer.payments">Secure payments</span>
+          <i class="fa-brands fa-cc-visa text-xl"></i>
+          <i class="fa-brands fa-cc-mastercard text-xl"></i>
+          <i class="fa-brands fa-cc-paypal text-xl"></i>
+          <i class="fa-brands fa-cc-apple-pay text-xl"></i>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="./js/data.js" defer></script>
+  <script src="./js/artwork.js" defer></script>
+  <script src="./js/i18n.js" defer></script>
+  <script src="./js/components.js" defer></script>
+  <script src="./js/cart.js" defer></script>
+  <script src="./js/layout.js" defer></script>
+  <script src="./js/home.js" defer></script>
+</body>
+</html>

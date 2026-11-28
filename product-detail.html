@@ -1,0 +1,485 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title data-i18n="meta.detail">Product details — BlueThread</title>
+  <meta name="description" content="Fabric notes, size guide, delivery and returns information for every BlueThread piece.">
+  <meta name="theme-color" content="#2563eb">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%232563eb'/%3E%3Cpath d='M22 20l10 6 10-6 10 6v22H12V26z' fill='none' stroke='white' stroke-width='3' stroke-linejoin='round'/%3E%3C/svg%3E">
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+Khmer:wght@400;500;600;700&family=Noto+Sans+SC:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brand: {
+              50: "#eff6ff", 100: "#dbeafe", 200: "#bfdbfe", 300: "#93c5fd",
+              400: "#60a5fa", 500: "#3b82f6", 600: "#2563eb", 700: "#1d4ed8",
+              800: "#1e40af", 900: "#1e3a8a"
+            }
+          },
+          fontFamily: {
+            sans: ["Inter", "Noto Sans Khmer", "Noto Sans SC", "ui-sans-serif", "system-ui", "sans-serif"]
+          },
+          boxShadow: {
+            soft: "0 24px 50px -34px rgba(15, 23, 42, 0.45)"
+          }
+        }
+      }
+    };
+  </script>
+
+  <!-- Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="./css/style.css">
+
+  <noscript>
+    <style>
+      [data-reveal] { opacity: 1 !important; transform: none !important; }
+      [data-lang-menu] { display: none !important; }
+    </style>
+  </noscript>
+</head>
+
+<body class="bg-white text-slate-900 antialiased overflow-x-hidden" data-page="shop">
+  <a href="#main" class="sr-only focus:not-sr-only focus:absolute focus:left-4 focus:top-4 focus:z-[120] focus:rounded-full focus:bg-brand-600 focus:px-4 focus:py-2 focus:text-sm focus:font-semibold focus:text-white">Skip to content</a>
+
+  <!-- Announcement bar -->
+  <div class="brand-gradient text-white">
+    <div class="mx-auto flex h-9 max-w-7xl items-center justify-center gap-2 px-4 text-[11px] font-medium sm:text-xs">
+      <i class="fa-solid fa-truck-fast text-[11px]"></i>
+      <span data-i18n="announce.text">Free express shipping on orders over $75</span>
+      <a href="./products.html" class="hidden items-center gap-1 font-semibold underline decoration-white/40 underline-offset-2 transition hover:text-brand-100 sm:inline-flex" data-i18n="announce.link">Shop now</a>
+    </div>
+  </div>
+
+  <!-- Header -->
+  <header id="site-header" class="sticky top-0 z-50 border-b border-transparent bg-white/90 backdrop-blur-md">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+      <div class="flex h-16 items-center justify-between gap-3 lg:h-20">
+        <a href="./index.html" class="flex items-center gap-2.5" aria-label="BlueThread home">
+          <span class="grid h-9 w-9 place-items-center rounded-xl bg-brand-600 text-white shadow-[0_12px_22px_-14px_rgba(37,99,235,1)]">
+            <svg viewBox="0 0 24 24" class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true">
+              <path d="M8 4l4 2 4-2 4 2v12H4V6l4-2z"></path>
+              <path d="M15 9h5"></path>
+            </svg>
+          </span>
+          <span class="text-lg font-extrabold tracking-tight text-slate-900">Blue<span class="text-brand-600">Thread</span></span>
+        </a>
+
+        <nav class="hidden items-center gap-1 text-sm font-medium text-slate-600 lg:flex" aria-label="Main navigation">
+          <a href="./index.html" class="nav-link" data-nav="home" data-i18n="nav.home">Home</a>
+          <a href="./products.html" class="nav-link" data-nav="shop" data-i18n="nav.shop">Shop</a>
+          <a href="./contact.html" class="nav-link" data-nav="contact" data-i18n="nav.contact">Contact</a>
+        </nav>
+
+        <div class="flex items-center gap-1 sm:gap-2">
+          <a href="./products.html" class="icon-btn hidden sm:inline-flex" aria-label="Search" data-i18n-aria="nav.search">
+            <i class="fa-solid fa-magnifying-glass"></i>
+          </a>
+
+          <div class="relative">
+            <button type="button" class="flex h-10 items-center gap-1.5 rounded-full px-3 text-slate-600 transition hover:bg-brand-50 hover:text-brand-700" data-lang-toggle aria-label="Language" data-i18n-aria="nav.language" aria-haspopup="true" aria-expanded="false">
+              <i class="fa-solid fa-globe text-sm"></i>
+              <span class="hidden text-xs font-semibold tracking-wide sm:inline" data-lang-label>EN</span>
+              <i class="fa-solid fa-chevron-down text-[9px] opacity-60"></i>
+            </button>
+            <div class="lang-menu absolute right-0 top-12 hidden w-44 rounded-2xl border border-slate-100 bg-white p-1.5 shadow-xl" data-lang-menu role="menu">
+              <button type="button" class="lang-option is-active" data-lang-option="en" role="menuitem"><span>English</span><i class="fa-solid fa-check check text-xs"></i></button>
+              <button type="button" class="lang-option" data-lang-option="km" role="menuitem"><span>ខ្មែរ</span><i class="fa-solid fa-check check text-xs"></i></button>
+              <button type="button" class="lang-option" data-lang-option="zh" role="menuitem"><span>中文</span><i class="fa-solid fa-check check text-xs"></i></button>
+            </div>
+          </div>
+
+          <button type="button" class="icon-btn relative" data-cart-toggle aria-label="Shopping bag" data-i18n-aria="nav.bag">
+            <i class="fa-solid fa-bag-shopping"></i>
+            <span data-cart-count class="absolute -right-0.5 -top-0.5 grid h-[18px] min-w-[18px] place-items-center rounded-full bg-brand-600 px-1 text-[10px] font-bold text-white">0</span>
+          </button>
+
+          <button type="button" class="icon-btn lg:hidden" data-menu-open aria-label="Menu" data-i18n-aria="nav.menu">
+            <i class="fa-solid fa-bars text-lg"></i>
+          </button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile menu -->
+  <div class="overlay lg:hidden" data-mobile-overlay></div>
+  <aside class="mobile-panel lg:hidden" data-mobile-panel aria-hidden="true" aria-label="Mobile navigation">
+    <div class="flex items-center justify-between border-b border-slate-100 px-5 py-4">
+      <span class="flex items-center gap-2 text-base font-extrabold text-slate-900">
+        <span class="grid h-8 w-8 place-items-center rounded-lg bg-brand-600 text-white">
+          <svg viewBox="0 0 24 24" class="h-4 w-4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M8 4l4 2 4-2 4 2v12H4V6l4-2z"></path></svg>
+        </span>
+        Blue<span class="text-brand-600">Thread</span>
+      </span>
+      <button type="button" class="icon-btn" data-menu-close aria-label="Close menu" data-i18n-aria="nav.close">
+        <i class="fa-solid fa-xmark text-xl"></i>
+      </button>
+    </div>
+
+    <div class="flex-1 overflow-y-auto px-5 py-6">
+      <nav class="space-y-1 text-base font-semibold text-slate-700">
+        <a href="./index.html" class="flex items-center justify-between rounded-xl px-3 py-3 transition hover:bg-brand-50 hover:text-brand-700">
+          <span data-i18n="nav.home">Home</span><i class="fa-solid fa-arrow-right text-xs text-slate-300"></i>
+        </a>
+        <a href="./products.html" class="flex items-center justify-between rounded-xl px-3 py-3 transition hover:bg-brand-50 hover:text-brand-700">
+          <span data-i18n="nav.shop">Shop</span><i class="fa-solid fa-arrow-right text-xs text-slate-300"></i>
+        </a>
+        <a href="./contact.html" class="flex items-center justify-between rounded-xl px-3 py-3 transition hover:bg-brand-50 hover:text-brand-700">
+          <span data-i18n="nav.contact">Contact</span><i class="fa-solid fa-arrow-right text-xs text-slate-300"></i>
+        </a>
+      </nav>
+
+      <p class="mt-7 px-3 text-[11px] font-bold uppercase tracking-[0.16em] text-slate-400" data-i18n="nav.language">Language</p>
+      <div class="mt-2 grid grid-cols-3 gap-2">
+        <button type="button" class="chip justify-center" data-lang-option="en">EN</button>
+        <button type="button" class="chip justify-center" data-lang-option="km">ខ្មែរ</button>
+        <button type="button" class="chip justify-center" data-lang-option="zh">中文</button>
+      </div>
+
+      <div class="mt-7 space-y-3 rounded-2xl bg-slate-50 p-4 text-sm text-slate-600">
+        <p class="flex items-center gap-2.5"><i class="fa-solid fa-phone text-brand-600"></i><span>+855 23 456 789</span></p>
+        <p class="flex items-center gap-2.5"><i class="fa-regular fa-envelope text-brand-600"></i><span>hello@bluethread.com</span></p>
+        <p class="flex items-center gap-2.5"><i class="fa-solid fa-location-dot text-brand-600"></i><span>Phnom Penh, Cambodia</span></p>
+      </div>
+    </div>
+
+    <div class="border-t border-slate-100 p-5">
+      <a href="./products.html" class="btn btn-primary w-full" data-i18n="common.shopNow">Shop now</a>
+    </div>
+  </aside>
+
+  <!-- Cart drawer -->
+  <div class="overlay" data-cart-overlay></div>
+  <aside class="drawer" data-cart-drawer aria-hidden="true" role="dialog" aria-modal="true" aria-label="Shopping bag">
+    <div class="flex items-center justify-between border-b border-slate-100 px-5 py-4">
+      <h2 class="flex items-center gap-2 text-base font-bold text-slate-900">
+        <i class="fa-solid fa-bag-shopping text-brand-600"></i>
+        <span data-i18n="cart.title">Your bag</span>
+        <span class="text-sm font-semibold text-slate-400" data-cart-title-count></span>
+      </h2>
+      <button type="button" class="icon-btn" data-cart-close aria-label="Close bag" data-i18n-aria="nav.close">
+        <i class="fa-solid fa-xmark text-xl"></i>
+      </button>
+    </div>
+
+    <div class="border-b border-slate-100 px-5 py-3">
+      <p class="text-xs font-medium text-slate-600" data-cart-shipping-text></p>
+      <div class="mt-2 h-1.5 overflow-hidden rounded-full bg-slate-100">
+        <div class="h-full rounded-full bg-brand-600 transition-all duration-500" style="width: 0%" data-cart-shipping-bar></div>
+      </div>
+    </div>
+
+    <div class="flex-1 overflow-y-auto px-5" data-cart-body>
+      <div data-cart-items></div>
+    </div>
+
+    <div class="hidden flex-1 flex-col items-center justify-center px-6 pb-10 text-center" data-cart-empty>
+      <span class="grid h-16 w-16 place-items-center rounded-full bg-brand-50 text-brand-600">
+        <i class="fa-solid fa-bag-shopping text-xl"></i>
+      </span>
+      <h3 class="mt-4 text-base font-semibold text-slate-900" data-i18n="cart.empty">Your bag is empty</h3>
+      <p class="mt-1 max-w-[16rem] text-sm text-slate-500" data-i18n="cart.emptyDesc">Add a few essentials and they will show up here.</p>
+      <a href="./products.html" class="btn btn-primary btn-sm mt-5" data-cart-close data-i18n="cart.continue">Continue shopping</a>
+    </div>
+
+    <div class="hidden border-t border-slate-100 px-5 py-4" data-cart-footer>
+      <div class="flex items-center justify-between text-sm">
+        <span class="text-slate-500" data-i18n="cart.subtotal">Subtotal</span>
+        <span class="text-lg font-bold text-slate-900" data-cart-subtotal>$0.00</span>
+      </div>
+      <button type="button" class="btn btn-primary mt-3 w-full" data-cart-checkout>
+        <i class="fa-solid fa-lock text-xs"></i>
+        <span data-i18n="cart.checkout">Checkout</span>
+      </button>
+      <p class="mt-2 text-center text-[11px] text-slate-400" data-i18n="cart.note">Taxes and shipping calculated at checkout.</p>
+    </div>
+  </aside>
+
+  <div id="toast-stack" class="pointer-events-none fixed bottom-4 right-4 z-[120] flex w-[calc(100%-2rem)] max-w-sm flex-col gap-2 sm:bottom-6 sm:right-6"></div>
+
+  <main id="main">
+    <div class="mx-auto max-w-7xl px-4 pt-7 sm:px-6 lg:px-8">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="./index.html" data-i18n="nav.home">Home</a>
+        <i class="fa-solid fa-chevron-right text-[8px]"></i>
+        <a href="./products.html" data-i18n="nav.shop">Shop</a>
+        <i class="fa-solid fa-chevron-right text-[8px]"></i>
+        <span class="truncate font-semibold text-slate-700" data-detail-crumb>Product</span>
+      </nav>
+    </div>
+
+    <div data-detail-main>
+      <section class="mx-auto max-w-7xl px-4 py-8 sm:px-6 lg:px-8 lg:py-12">
+        <div class="grid gap-10 lg:grid-cols-2 lg:gap-14">
+          <!-- Gallery -->
+          <div class="lg:sticky lg:top-28 lg:self-start">
+            <div class="overflow-hidden rounded-3xl border border-slate-100 bg-slate-50 p-3">
+              <div class="art aspect-[4/5] overflow-hidden rounded-2xl" data-detail-gallery></div>
+            </div>
+            <div class="mt-3 flex gap-2.5" data-detail-thumbs></div>
+            <p class="mt-4 flex items-center justify-center gap-2 text-[11px] text-slate-400">
+              <i class="fa-solid fa-circle-info text-[10px]"></i>
+              <span data-i18n="banner.note">Free shipping over $75 · 30-day returns</span>
+            </p>
+          </div>
+
+          <!-- Purchase panel -->
+          <div>
+            <div class="flex items-center justify-between gap-3">
+              <p class="text-[11px] font-bold uppercase tracking-[0.18em] text-brand-600" data-detail-category>Women</p>
+              <span class="inline-flex items-center gap-1.5 rounded-full bg-emerald-50 px-2.5 py-1 text-[10px] font-bold uppercase tracking-wide text-emerald-700">
+                <span class="h-1.5 w-1.5 rounded-full bg-emerald-500"></span>
+                <span data-i18n="detail.inStock">In stock</span>
+              </span>
+            </div>
+
+            <h1 class="mt-2 text-2xl font-extrabold leading-tight tracking-tight text-slate-900 sm:text-3xl" data-detail-name>Product</h1>
+
+            <div class="mt-3 flex flex-wrap items-center gap-2" data-detail-rating></div>
+
+            <p class="mt-4 text-xl font-extrabold text-slate-900" data-detail-price>$0.00</p>
+
+            <p class="mt-3 text-sm leading-relaxed text-slate-600" data-detail-summary></p>
+
+            <ul class="mt-5 space-y-2" data-detail-bullets></ul>
+
+            <div class="mt-7 space-y-6 border-t border-slate-100 pt-6">
+              <div>
+                <div class="flex items-center justify-between gap-3">
+                  <span class="text-[11px] font-bold uppercase tracking-[0.14em] text-slate-500" data-i18n="detail.color">Colour</span>
+                  <span class="text-xs font-semibold text-slate-900" data-color-name></span>
+                </div>
+                <div class="mt-3 flex items-center gap-2.5" data-detail-colors></div>
+              </div>
+
+              <div>
+                <div class="flex items-center justify-between gap-3">
+                  <span class="text-[11px] font-bold uppercase tracking-[0.14em] text-slate-500" data-i18n="detail.size">Size</span>
+                  <button type="button" data-size-guide-open class="inline-flex items-center gap-1.5 text-xs font-semibold text-brand-700 transition hover:text-brand-900">
+                    <i class="fa-solid fa-ruler-horizontal text-[10px]"></i>
+                    <span data-i18n="detail.sizeGuide">Size guide</span>
+                  </button>
+                </div>
+                <div class="mt-3 flex flex-wrap gap-2" data-detail-sizes></div>
+              </div>
+
+              <div>
+                <span class="text-[11px] font-bold uppercase tracking-[0.14em] text-slate-500" data-i18n="detail.quantity">Quantity</span>
+                <div class="mt-2 inline-flex items-center rounded-full border border-slate-200 p-1">
+                  <button type="button" data-qty-dec class="grid h-8 w-8 place-items-center rounded-full text-slate-500 transition hover:text-brand-700" aria-label="Decrease quantity">
+                    <i class="fa-solid fa-minus text-[10px]"></i>
+                  </button>
+                  <span class="w-10 text-center text-sm font-semibold text-slate-900" data-qty-value>1</span>
+                  <button type="button" data-qty-inc class="grid h-8 w-8 place-items-center rounded-full text-slate-500 transition hover:text-brand-700" aria-label="Increase quantity">
+                    <i class="fa-solid fa-plus text-[10px]"></i>
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <div class="mt-6 flex flex-col gap-2 sm:flex-row">
+              <button type="button" data-add-to-bag class="btn btn-primary flex-1">
+                <i class="fa-solid fa-bag-shopping text-xs"></i>
+                <span data-i18n="detail.addToCart">Add to bag</span>
+              </button>
+              <button type="button" data-wishlist class="btn btn-secondary">
+                <i class="fa-regular fa-heart"></i>
+                <span data-i18n="detail.wishlist">Save for later</span>
+              </button>
+            </div>
+
+            <div class="mt-4 flex flex-wrap items-center justify-between gap-2 text-[11px] text-slate-400">
+              <span class="inline-flex items-center gap-1.5 font-semibold text-emerald-600">
+                <i class="fa-solid fa-circle-check text-[10px]"></i>
+                <span data-i18n="detail.inStock">In stock</span>
+              </span>
+              <span><span data-i18n="detail.sku">SKU</span>: <span class="font-semibold text-slate-600" data-detail-sku></span></span>
+            </div>
+
+            <div class="mt-7 grid gap-3 rounded-2xl border border-slate-100 bg-slate-50/70 p-4 sm:grid-cols-3">
+              <div class="flex items-start gap-2.5">
+                <i class="fa-solid fa-truck-fast mt-0.5 text-sm text-brand-600"></i>
+                <div>
+                  <p class="text-xs font-bold text-slate-900" data-i18n="detail.delivery1Title">Free shipping over $75</p>
+                  <p class="mt-0.5 text-[11px] leading-relaxed text-slate-500" data-i18n="detail.delivery1Desc">Orders ship within 24 hours.</p>
+                </div>
+              </div>
+              <div class="flex items-start gap-2.5">
+                <i class="fa-solid fa-rotate-left mt-0.5 text-sm text-brand-600"></i>
+                <div>
+                  <p class="text-xs font-bold text-slate-900" data-i18n="detail.delivery2Title">30-day returns</p>
+                  <p class="mt-0.5 text-[11px] leading-relaxed text-slate-500" data-i18n="detail.delivery2Desc">Free returns and exchanges.</p>
+                </div>
+              </div>
+              <div class="flex items-start gap-2.5">
+                <i class="fa-solid fa-lock mt-0.5 text-sm text-brand-600"></i>
+                <div>
+                  <p class="text-xs font-bold text-slate-900" data-i18n="detail.delivery3Title">Secure payment</p>
+                  <p class="mt-0.5 text-[11px] leading-relaxed text-slate-500" data-i18n="detail.delivery3Desc">All major cards accepted.</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Tabs -->
+            <div class="mt-7">
+              <div class="flex gap-6 overflow-x-auto border-b border-slate-100 no-scrollbar" role="tablist">
+                <button type="button" data-tab="description" class="tab-btn is-active whitespace-nowrap" role="tab" aria-selected="true" data-i18n="detail.tabDesc">Description</button>
+                <button type="button" data-tab="details" class="tab-btn whitespace-nowrap" role="tab" aria-selected="false" data-i18n="detail.tabDetails">Materials &amp; care</button>
+                <button type="button" data-tab="shipping" class="tab-btn whitespace-nowrap" role="tab" aria-selected="false" data-i18n="detail.tabShipping">Shipping &amp; returns</button>
+              </div>
+
+              <div class="py-5 text-sm leading-relaxed text-slate-600">
+                <div data-tab-panel="description">
+                  <p data-detail-description></p>
+                  <ul class="mt-4 space-y-2" data-detail-highlights></ul>
+                </div>
+                <div data-tab-panel="details" class="hidden">
+                  <p data-i18n="detail.care">Machine wash cold with similar colours. Do not bleach. Tumble dry low. Warm iron if needed.</p>
+                  <ul class="mt-4 space-y-2" data-detail-bullets-secondary></ul>
+                </div>
+                <div data-tab-panel="shipping" class="hidden">
+                  <p data-i18n="detail.shipping">Free express shipping on orders over $75...</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Related -->
+      <section class="border-y border-slate-100 bg-slate-50/70 py-14 lg:py-16">
+        <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+          <div class="flex flex-col gap-3 sm:flex-row sm:items-end sm:justify-between" data-reveal>
+            <div>
+              <p class="text-[11px] font-bold uppercase tracking-[0.18em] text-brand-600" data-i18n="detail.relatedEyebrow">Complete the look</p>
+              <h2 class="mt-2 text-2xl font-extrabold tracking-tight text-slate-900" data-i18n="detail.relatedTitle">You may also like</h2>
+              <p class="mt-1.5 text-sm text-slate-500" data-i18n="detail.relatedSubtitle">Pairs well with your selection.</p>
+            </div>
+            <a href="./products.html" class="btn btn-secondary btn-sm self-start sm:self-auto">
+              <span data-i18n="common.viewAll">View all</span>
+              <i class="fa-solid fa-arrow-right text-[10px]"></i>
+            </a>
+          </div>
+          <div class="mt-8 grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4" data-related></div>
+        </div>
+      </section>
+    </div>
+
+    <!-- Not found -->
+    <section class="mx-auto hidden max-w-lg px-4 py-24 text-center" data-detail-notfound>
+      <span class="mx-auto grid h-16 w-16 place-items-center rounded-full bg-brand-50 text-brand-600">
+        <i class="fa-solid fa-shirt text-xl"></i>
+      </span>
+      <h1 class="mt-5 text-2xl font-extrabold text-slate-900" data-i18n="detail.notFound">Product not found</h1>
+      <p class="mt-2 text-sm text-slate-500" data-i18n="detail.notFoundDesc">The product you are looking for is not available.</p>
+      <a href="./products.html" class="btn btn-primary mt-6">
+        <i class="fa-solid fa-arrow-left text-xs"></i>
+        <span data-i18n="detail.backToShop">Back to shop</span>
+      </a>
+    </section>
+
+    <!-- Size guide modal -->
+    <div class="fixed inset-0 z-[95] hidden" data-size-guide-modal aria-hidden="true" role="dialog" aria-modal="true">
+      <div class="absolute inset-0 bg-slate-900/50 backdrop-blur-sm" data-size-guide-overlay></div>
+      <div class="absolute inset-x-4 top-1/2 mx-auto max-w-md -translate-y-1/2 rounded-2xl bg-white p-6 shadow-2xl">
+        <div class="flex items-start justify-between gap-4">
+          <div>
+            <h2 class="text-lg font-extrabold text-slate-900" data-i18n="detail.sizeGuideTitle">Size guide</h2>
+            <p class="mt-1 text-xs leading-relaxed text-slate-500" data-i18n="detail.sizeGuideNote">Measurements in centimetres.</p>
+          </div>
+          <button type="button" class="icon-btn -mr-1 -mt-1" data-size-guide-close aria-label="Close size guide" data-i18n-aria="detail.close">
+            <i class="fa-solid fa-xmark text-lg"></i>
+          </button>
+        </div>
+        <div class="mt-5 rounded-xl border border-slate-100 bg-slate-50/60 p-4" data-size-guide-body></div>
+      </div>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="border-t border-slate-100 bg-slate-50">
+    <div class="mx-auto max-w-7xl px-4 py-14 sm:px-6 lg:px-8">
+      <div class="grid gap-10 lg:grid-cols-12">
+        <div class="lg:col-span-4">
+          <a href="./index.html" class="flex items-center gap-2.5" aria-label="BlueThread home">
+            <span class="grid h-9 w-9 place-items-center rounded-xl bg-brand-600 text-white">
+              <svg viewBox="0 0 24 24" class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M8 4l4 2 4-2 4 2v12H4V6l4-2z"></path></svg>
+            </span>
+            <span class="text-lg font-extrabold tracking-tight text-slate-900">Blue<span class="text-brand-600">Thread</span></span>
+          </a>
+          <p class="mt-4 max-w-sm text-sm leading-relaxed text-slate-500" data-i18n="footer.about">Modern essentials in considered fabrics, made to be worn every day.</p>
+          <div class="mt-5 flex items-center gap-2">
+            <a href="#" class="grid h-9 w-9 place-items-center rounded-full border border-slate-200 bg-white text-slate-500 transition hover:border-brand-200 hover:text-brand-600" aria-label="Instagram"><i class="fa-brands fa-instagram text-sm"></i></a>
+            <a href="#" class="grid h-9 w-9 place-items-center rounded-full border border-slate-200 bg-white text-slate-500 transition hover:border-brand-200 hover:text-brand-600" aria-label="Facebook"><i class="fa-brands fa-facebook-f text-sm"></i></a>
+            <a href="#" class="grid h-9 w-9 place-items-center rounded-full border border-slate-200 bg-white text-slate-500 transition hover:border-brand-200 hover:text-brand-600" aria-label="Telegram"><i class="fa-brands fa-telegram text-sm"></i></a>
+            <a href="#" class="grid h-9 w-9 place-items-center rounded-full border border-slate-200 bg-white text-slate-500 transition hover:border-brand-200 hover:text-brand-600" aria-label="TikTok"><i class="fa-brands fa-tiktok text-sm"></i></a>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-2 gap-8 sm:grid-cols-3 lg:col-span-8">
+          <div>
+            <h3 class="text-[11px] font-bold uppercase tracking-[0.16em] text-slate-400" data-i18n="footer.shop">Shop</h3>
+            <ul class="mt-4 space-y-2.5 text-sm text-slate-600">
+              <li><a href="./products.html" class="transition hover:text-brand-700" data-i18n="footer.newArrivals">New arrivals</a></li>
+              <li><a href="./products.html?category=women" class="transition hover:text-brand-700" data-i18n="footer.women">Women</a></li>
+              <li><a href="./products.html?category=men" class="transition hover:text-brand-700" data-i18n="footer.men">Men</a></li>
+              <li><a href="./products.html?category=accessories" class="transition hover:text-brand-700" data-i18n="footer.accessories">Accessories</a></li>
+            </ul>
+          </div>
+          <div>
+            <h3 class="text-[11px] font-bold uppercase tracking-[0.16em] text-slate-400" data-i18n="footer.help">Help</h3>
+            <ul class="mt-4 space-y-2.5 text-sm text-slate-600">
+              <li><a href="./contact.html" class="transition hover:text-brand-700" data-i18n="footer.contactUs">Contact us</a></li>
+              <li><a href="./contact.html#faq" class="transition hover:text-brand-700" data-i18n="footer.shipping">Shipping &amp; returns</a></li>
+              <li><a href="./product-detail.html?id=p1" class="transition hover:text-brand-700" data-i18n="footer.sizeGuide">Size guide</a></li>
+              <li><a href="./contact.html" class="transition hover:text-brand-700" data-i18n="footer.track">Track order</a></li>
+            </ul>
+          </div>
+          <div>
+            <h3 class="text-[11px] font-bold uppercase tracking-[0.16em] text-slate-400" data-i18n="footer.company">Company</h3>
+            <ul class="mt-4 space-y-2.5 text-sm text-slate-600">
+              <li><a href="./index.html#values" class="transition hover:text-brand-700" data-i18n="footer.story">Our story</a></li>
+              <li><a href="./index.html#values" class="transition hover:text-brand-700" data-i18n="footer.sustainability">Sustainability</a></li>
+              <li><a href="./contact.html" class="transition hover:text-brand-700" data-i18n="footer.stores">Stores</a></li>
+              <li><a href="./contact.html" class="transition hover:text-brand-700" data-i18n="footer.careers">Careers</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="mt-12 flex flex-col gap-4 border-t border-slate-200 pt-6 sm:flex-row sm:items-center sm:justify-between">
+        <p class="text-xs text-slate-500">
+          &copy; <span data-year>2026</span> BlueThread. <span data-i18n="footer.rights">All rights reserved.</span>
+        </p>
+        <div class="flex items-center gap-3 text-slate-400">
+          <span class="text-[10px] font-semibold uppercase tracking-[0.12em]" data-i18n="footer.payments">Secure payments</span>
+          <i class="fa-brands fa-cc-visa text-xl"></i>
+          <i class="fa-brands fa-cc-mastercard text-xl"></i>
+          <i class="fa-brands fa-cc-paypal text-xl"></i>
+          <i class="fa-brands fa-cc-apple-pay text-xl"></i>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="./js/data.js" defer></script>
+  <script src="./js/artwork.js" defer></script>
+  <script src="./js/i18n.js" defer></script>
+  <script src="./js/components.js" defer></script>
+  <script src="./js/cart.js" defer></script>
+  <script src="./js/layout.js" defer></script>
+  <script src="./js/detail.js" defer></script>
+</body>
+</html>
